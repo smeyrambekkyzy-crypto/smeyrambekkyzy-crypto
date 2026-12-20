@@ -10,19 +10,19 @@ I'm Sayana, a developer learning by building small web projects. I like working 
 
 ## Featured Projects
 
-**[StudyHub](https://github.com/smeyrambekkyzy-crypto/studyhub)**  ·  [Live demo ↗](https://smeyrambekkyzy-crypto.github.io/studyhub/)
+**[StudyHub](https://github.com/smeyrambekkyzy-crypto/devops-1)**  ·  [Live demo ↗](https://smeyrambekkyzy-crypto.github.io/devops-1/)
 
 A responsive React site for study projects. Reusable cards share one content file, and GitHub Actions builds and publishes the site.
 
-**[Users API](https://github.com/smeyrambekkyzy-crypto/devops-labs/tree/main/users-api)**
+**[Users API](https://github.com/smeyrambekkyzy-crypto/saya/tree/main/users-api)**
 
 A local Node.js service for creating, reading and editing user records. HTTP tests cover the full CRUD cycle and invalid requests.
 
 ## Project Statistics
 
-![2 projects built and 1 live apps](assets/stats.svg)
+![2 projects built and 1 live app](assets/stats.svg)
 
-I count individual projects with public source code. Only projects with a verified public demo count as live apps. Exercises are listed separately in [DevOps Labs](https://github.com/smeyrambekkyzy-crypto/devops-labs).
+I count individual projects with public source code. Only projects with a verified public demo count as live apps. Exercises are listed separately in [DevOps Labs](https://github.com/smeyrambekkyzy-crypto/saya).
 
 ## Currently Learning
 

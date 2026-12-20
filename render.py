@@ -24,8 +24,9 @@ for p in projects:
     cards.append(links + '\n\n' + p['description'])
 
 total = len(seen)
+summary = f"{total} project{'s' if total != 1 else ''} built and {live} live app{'s' if live != 1 else ''}"
 stats = f"""<svg xmlns="http://www.w3.org/2000/svg" width="590" height="86" viewBox="0 0 590 86">
-<title>{total} projects built, {live} apps live</title>
+<title>{summary}</title>
 <rect width="590" height="86" rx="15" fill="#151422"/>
 <path d="M302 20V66" stroke="#544c6b"/>
 <g font-family="sans-serif" fill="#e3dfee" font-size="21">
@@ -49,9 +50,9 @@ I'm Sayana, a developer learning by building small web projects. I like working 
 
 ## Project Statistics
 
-![{total} projects built and {live} live apps](assets/stats.svg)
+![{summary}](assets/stats.svg)
 
-I count individual projects with public source code. Only projects with a verified public demo count as live apps. Exercises are listed separately in [DevOps Labs](https://github.com/smeyrambekkyzy-crypto/devops-labs).
+I count individual projects with public source code. Only projects with a verified public demo count as live apps. Exercises are listed separately in [DevOps Labs](https://github.com/smeyrambekkyzy-crypto/saya).
 
 ## Currently Learning
 
